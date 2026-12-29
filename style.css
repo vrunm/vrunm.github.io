@@ -13,7 +13,6 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 .wrap{max-width:760px;margin:0 auto;padding:0 24px}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:16px;top:8px;background:var(--panel);padding:8px 12px;z-index:1}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 header.top{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
 header.top .brand{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:15px;font-weight:500;color:var(--accent);text-decoration:none}
 nav{display:flex;flex-wrap:wrap;gap:6px 18px}
@@ -42,14 +41,10 @@ h2{font-size:24px;font-weight:600;letter-spacing:-.01em;color:var(--text);margin
 .row a{color:var(--accent);text-underline-offset:3px}
 .card p{font-size:16px}
 .card p:not(.tag){margin:0 0 10px}
-.card .note{border-left:3px solid var(--accent);padding-left:10px;color:var(--muted);font-size:14px}
-details{font-size:15px}
-summary{cursor:pointer;color:var(--accent);font:400 13px "IBM Plex Mono",ui-monospace,Menlo,monospace;width:fit-content}
-.card details summary+p{margin-top:10px}
-details ul{padding-left:20px;margin:10px 0}
-details li{margin-bottom:6px}
-details li::marker{color:var(--accent)}
-details li b{color:var(--text);font-weight:600}
+.card ul:not(.chips){padding-left:20px;margin:10px 0;font-size:16px}
+.card ul:not(.chips) li{margin-bottom:6px}
+.card li::marker{color:var(--accent)}
+.card li b{color:var(--text);font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:12px 0 0}
 .chips li{font:400 12px/1.4 "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--tag-ink);background:var(--tag-bg);padding:4px 10px;border-radius:12px}
 .entry{margin-bottom:24px}
@@ -62,13 +57,8 @@ details li b{color:var(--text);font-weight:600}
 .entry li::marker{color:var(--accent)}
 .entry li a{color:var(--accent);text-underline-offset:3px}
 .prs{margin:8px 0 0;font-size:15px}
-dl{margin:0}
-dl>div{display:grid;grid-template-columns:180px 1fr;gap:8px 16px;margin-bottom:14px}
-dt{color:var(--text);font-weight:500;font-size:15px}
-dd{margin:0}
-dd .chips{margin:0}
 footer{margin-top:56px;padding:24px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 
-@media(max-width:520px){nav{gap:6px 12px}nav a{font-size:14px}.hero{padding-top:40px}dl>div{grid-template-columns:1fr}}
+@media(max-width:520px){nav{gap:6px 12px}nav a{font-size:14px}.hero{padding-top:40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{body{background:#fff;color:#000}header.top nav,.links,.skip,summary{display:none}details::details-content{content-visibility:visible;display:block}.chips li{background:none;color:#000;padding:0}.card{break-inside:avoid;border-color:#bbb}}
+@media print{body{background:#fff;color:#000}header.top nav,.links,.skip{display:none}.chips li{background:none;color:#000;padding:0}.card{break-inside:avoid;border-color:#bbb}}
